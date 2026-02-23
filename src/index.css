@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import 'tailwindcss';
+@import "slick-carousel/slick/slick.css";
+@import "slick-carousel/slick/slick-theme.css";
+
+
+@theme{
+  --breakpoint-*: initial;
+  --breakpoint-sm:576px;
+  --breakpoint-md:768px;
+  --breakpoint-lg:1024px;
+  --breakpoint-xl:1170px;
+  --color-white:#FAFAFA;
+  --color-red:#DB4444;
+  --color-white:#FAFAFA;
+  --font-inter:"Inter", sans-serif;
+  --font-poppins: "Poppins", sans-serif;
+}
+*{
+  font-family: "Poppins", sans-serif;
+}
+.slick-dots li button::before{
+  width:12px;
+  height:12px;
+  border-radius: 50%;
+  background-color: #5e5e5e;
+  content: '';
+  opacity: 1;
+}
+.slick-dots li.slick-active button::before{
+  content: '';
+  background-color: #DB4444;
+  outline: 2px solid white;
+}
+.slick-dots{
+  bottom:13px;
+}
+.slick-arrow{
+  position:absolute;
+
+}
+.bannerDiv .slick-arrow{
+  display: none !important;
+}
+.singleCard:hover p{
+  bottom:0;
+}
+.navItem::before{
+  content:'';
+  width:0%;
+  height:1px;
+  background-color: black;
+  position:absolute;
+  left:0;
+  bottom:0;
+}
+.navItem:hover::before{
+  width:100%;
+}
